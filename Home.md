@@ -1,4 +1,4 @@
-![Logo](https://raw.githubusercontent.com/wiki/sduplooy/Celloc/images/186401-64.png)
+![Logo](https://raw.githubusercontent.com/wiki/sduplooy/Celloc/images/186401-64-plugin.png)
 # What is Celloc.DataTable.Aggregations?
 
 Celloc.DataTable.Aggregations provides additional extension methods for DataTable. It provides the following DataTable extension methods:
