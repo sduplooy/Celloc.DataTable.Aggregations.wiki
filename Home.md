@@ -9,4 +9,4 @@ Celloc.DataTable.Aggregations provides additional extension methods for DataTabl
 
 To install the package from NuGet, run the following command:
 
-`PM> Install-Package Celloc.DataTable`
+`PM> Install-Package Celloc.DataTable.Aggregations`
