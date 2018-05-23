@@ -15,6 +15,6 @@ var result = myDataTable.Max<decimal>("B1:B?")
 or
 
 ```C#
-var result = myDataTable.Sum<decimal>(((1,0),(1,2)))
+var result = myDataTable.Max<decimal>(((1,0),(1,2)))
 //result: 30.60
 ```
