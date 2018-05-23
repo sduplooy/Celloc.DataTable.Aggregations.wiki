@@ -4,6 +4,8 @@
 Celloc.DataTable.Aggregations provides additional extension methods for DataTable. It provides the following DataTable extension methods:
 * [GroupBy](https://github.com/sduplooy/Celloc.DataTable.Aggregations/wiki/GroupBy)
 * [Sum](https://github.com/sduplooy/Celloc.DataTable.Aggregations/wiki/Sum)
+* [Min](https://github.com/sduplooy/Celloc.DataTable.Aggregations/wiki/Min)
+* [Max](https://github.com/sduplooy/Celloc.DataTable.Aggregations/wiki/Max)
 
 # How do I get it?
 
